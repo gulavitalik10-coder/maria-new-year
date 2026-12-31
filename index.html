@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09152b">
+<title>Для Марії ❤️</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif}
+body{
+ color:#fff7e8; overflow-x:hidden;
+ background:radial-gradient(ellipse at 50% 25%,#243b63 0%,#101f3c 43%,#070e20 100%);
+ min-height:100vh; display:flex; align-items:center; justify-content:center;
+ padding:26px 16px; text-align:center;
+}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.45;
+ background:radial-gradient(circle at 15% 20%,#f6d99a 0 1px,transparent 2px),
+ radial-gradient(circle at 80% 12%,#fff 0 1px,transparent 2px),
+ radial-gradient(circle at 70% 70%,#f6d99a 0 1px,transparent 2px);
+ background-size:170px 170px,210px 210px,240px 240px}
+.snow{position:fixed;top:-12px;color:#fff;z-index:5;pointer-events:none;
+ animation:fall linear infinite;text-shadow:0 0 8px #fff}
+@keyframes fall{to{transform:translateY(110vh) translateX(35px);opacity:.2}}
+.card{position:relative;width:min(100%,520px);padding:30px 22px 34px;
+ border:1px solid rgba(245,211,145,.45);border-radius:28px;
+ background:rgba(5,13,31,.64);box-shadow:0 0 45px #d5a84b22, inset 0 0 35px #d5a84b0d;
+ backdrop-filter:blur(8px);z-index:2}
+.top{font-size:13px;letter-spacing:4px;color:#e9c77d;text-transform:uppercase}
+.tree{font-size:clamp(76px,22vw,112px);line-height:1.35;
+ filter:drop-shadow(0 0 13px #e6bd58);animation:glow 2.8s ease-in-out infinite}
+@keyframes glow{50%{filter:drop-shadow(0 0 25px #ffd875)}}
+h1{font-size:clamp(29px,8vw,42px);line-height:1.15;margin:8px 0 12px;color:#ffe6ad}
+.subtitle{font-size:17px;line-height:1.6;color:#d8e3f4;margin:0 auto 24px;max-width:390px}
+button{border:0;border-radius:999px;padding:16px 25px;font-size:17px;font-weight:bold;
+ color:#34230b;background:linear-gradient(135deg,#ffe6a2,#c9953d);
+ box-shadow:0 0 24px #e6b65366;cursor:pointer;transition:transform .2s}
+button:active{transform:scale(.97)}
+#letter{display:none;margin-top:26px;text-align:left;line-height:1.75;font-size:17px;
+ color:#f8edda;animation:appear .9s ease both}
+#letter h2{text-align:center;color:#ffe1a0;font-size:25px}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.heart{color:#ffb9c8;text-align:center;font-size:25px;margin-top:18px}
+footer{font-size:12px;color:#aebdd4;margin-top:26px;letter-spacing:1px}
+</style>
+</head>
+<body>
+<main class="card">
+ <div class="top">✨ З Новим 2027 роком ✨</div>
+ <div class="tree" aria-hidden="true">🎄</div>
+ <h1>Для тебе, Маріє ❤️</h1>
+ <p class="subtitle">У цю чарівну зимову ніч є дещо особливе, що я хочу тобі сказати…</p>
+ <button id="open" type="button">Відкрити моє привітання 🎁</button>
+ <section id="letter">
+  <h2>Маріє, з Новим роком! ❤️</h2>
+  <p>Хочу побажати тобі не просто щастя, а справжнього душевного тепла.</p>
+  <p>Нехай твої очі частіше світяться від радості, серце буде сповнене спокою, а кожен новий день приносить щось прекрасне.</p>
+  <p>Бажаю тобі щирих усмішок, приємних несподіванок і людей, поруч із якими можна бути собою. Нехай здійснюються твої мрії, а в житті буде якомога більше світлих моментів.</p>
+  <p>Дякую тобі за те, що ти є в моєму житті. Можливо, не всі слова можна сказати вголос, але деякі люди займають особливе місце в серці.</p>
+  <p>Нехай цей рік буде до тебе добрим, ніжним і щедрим на щасливі миті.</p>
+  <p style="text-align:center">З теплом і найкращими побажаннями…</p>
+  <div class="heart">❤️✨❤️</div>
+ </section>
+ <footer>Зроблено з теплом саме для тебе</footer>
+</main>
+<script>
+const symbols=["❄","❅","✧","·"];
+for(let i=0;i<38;i++){
+ const s=document.createElement("span");s.className="snow";
+ s.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+ s.style.left=Math.random()*100+"vw";
+ s.style.fontSize=(9+Math.random()*17)+"px";
+ s.style.opacity=(.35+Math.random()*.6);
+ s.style.animationDuration=(7+Math.random()*12)+"s";
+ s.style.animationDelay=(-Math.random()*18)+"s";
+ document.body.appendChild(s);
+}
+document.getElementById("open").addEventListener("click",()=>{
+ document.getElementById("letter").style.display="block";
+ document.getElementById("open").style.display="none";
+});
+</script>
+</body>
+</html>
