@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d20">
+<title>Для Марії ❤️</title>
+<style>
+:root{--gold:#f7d995;--cream:#fff7e9;--pink:#ffb9d0;--blue:#a9c9ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--cream);font-family:Georgia,serif;text-align:center;
+background:radial-gradient(ellipse at 50% 8%,#263b68 0%,#111d3a 42%,#060a17 100%);
+display:grid;place-items:center;padding:26px 14px}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.45;
+background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#f7d995 1px,transparent 1.5px);
+background-size:95px 95px,147px 147px;background-position:0 0,35px 50px}
+.snow{position:fixed;top:-20px;z-index:1;color:#fff;pointer-events:none;animation:fall linear infinite;text-shadow:0 0 8px #fff}
+@keyframes fall{to{transform:translate3d(35px,110vh,0);opacity:.1}}
+.card{position:relative;z-index:2;width:min(100%,560px);padding:30px 23px 27px;border:1px solid #f7d99588;border-radius:30px;
+background:linear-gradient(145deg,#101b36ed,#080e20f2);box-shadow:0 20px 80px #0008,0 0 45px #e4bd6540;backdrop-filter:blur(12px)}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(30px,8vw,45px);line-height:1.12;color:#ffe6b1;margin:12px 0}
+.subtitle{max-width:410px;margin:0 auto 18px;color:#dce6f7;font-size:17px;line-height:1.6}
+.romantic-mark{font-size:32px;margin:15px 0 4px;filter:drop-shadow(0 0 14px #ff9ebc);animation:rosefloat 3.5s ease-in-out infinite}
+.romantic-mark span{font-size:18px;color:var(--gold);vertical-align:middle;margin:0 8px}
+.soft{margin-top:9px;color:#ffd2df}
+.tree{font-size:36px;margin:8px 0 0;filter:drop-shadow(0 0 18px #f5d17c);animation:treeglow 2.6s infinite alternate}
+.intro-hearts{color:#f6c3d4;font-size:18px;letter-spacing:5px;margin:8px 0 15px;opacity:.9}
+@keyframes rosefloat{50%{transform:translateY(-5px) scale(1.04)}}
+@keyframes treeglow{to{filter:drop-shadow(0 0 29px #ffe39a)}}
+.gift-area{height:155px;display:grid;place-items:center;margin:8px auto 12px}
+.gift{position:relative;width:112px;height:88px;cursor:pointer;filter:drop-shadow(0 12px 18px #0008);transition:transform .25s}
+.gift:hover{transform:translateY(-5px) scale(1.04)}
+.box{position:absolute;bottom:0;left:5px;width:102px;height:67px;border-radius:7px;background:linear-gradient(135deg,#c72d56,#8f173b);border:1px solid #ffb9d0}
+.box:before{content:"";position:absolute;left:41px;top:0;width:19px;height:100%;background:#f6d58b}
+.lid{position:absolute;top:18px;left:0;width:112px;height:22px;border-radius:6px;background:linear-gradient(135deg,#ed5279,#a91d49);border:1px solid #ffb9d0;transform-origin:8px 18px;transition:transform .7s ease}
+.lid:before{content:"";position:absolute;left:46px;top:0;width:19px;height:100%;background:#f6d58b}
+.bow{position:absolute;top:0;left:42px;width:28px;height:19px;border:6px solid #f6d58b;border-radius:50% 50% 4px 50%;transform:rotate(25deg)}
+.bow:after{content:"";position:absolute;width:28px;height:19px;border:6px solid #f6d58b;border-radius:50% 50% 50% 4px;left:12px;top:-7px;transform:rotate(-48deg)}
+.gift.opened .lid{transform:translate(-12px,-37px) rotate(-27deg)}
+.gift.opened{animation:giftpop .55s ease}
+@keyframes giftpop{50%{transform:scale(1.12)}}
+button{font: bold 15px Arial,sans-serif;border:0;border-radius:999px;padding:14px 21px;cursor:pointer;transition:.2s}
+button:active{transform:scale(.97)}
+.primary{color:#34230b;background:linear-gradient(135deg,#fff0bd,#d2a34e);box-shadow:0 0 25px #e6b65366}
+.primary:hover{filter:brightness(1.08)}
+.controls{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:15px}
+.secondary{color:#ffe9b8;background:#ffffff12;border:1px solid #f7d99577}
+.music-player{display:none;margin:16px auto 0;padding:15px;border:1px solid #f7d99555;border-radius:18px;background:#ffffff0a;text-align:center}
+.music-player p{margin:0 0 12px;color:#ffe4ad}
+.music-player small{display:block;margin-top:10px;color:#c5cde0;font:12px Arial,sans-serif;line-height:1.5}
+.video-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#050812}
+.video-frame iframe{width:100%;height:100%;border:0}
+#letter{display:none;text-align:left;margin-top:27px;padding:22px 18px;border-radius:20px;border:1px solid #f7d99555;background:#ffffff09;line-height:1.75;font-size:17px;animation:appear .9s ease both}
+#letter h2{text-align:center;color:#ffe1a0;font-size:26px;line-height:1.3}
+#letter p{margin:13px 0}
+@keyframes appear{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.heart{display:block;margin:17px auto 5px;background:transparent;color:var(--pink);font-size:38px;padding:2px 14px;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.16)}}
+#secret{display:none;text-align:center;color:#ffe3ae;margin-top:12px}
+footer{font:11px Arial,sans-serif;color:#aebdd4;margin-top:24px;letter-spacing:1.5px}
+#fireworks{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="fireworks"></canvas>
+<main class="card">
+  <div class="eyebrow">✨ З Новим 2027 роком ✨</div>
+  <div class="romantic-mark" aria-hidden="true">🌹 <span>✦</span> 🌹</div>
+  <div class="tree" aria-hidden="true">✨</div>
+  <div class="eyebrow soft">ОДНЕ ОСОБЛИВЕ ПОСЛАННЯ</div>
+  <h1>Маріє, ця мить — для тебе ❤️</h1>
+  <p class="subtitle">Серед тисячі вогників сьогодні хочеться запалити один — спеціально для тебе. Тут є кілька слів, які я давно хотів подарувати тобі…</p>
+  <div class="intro-hearts" aria-hidden="true">♡　✧　♡</div>
+  <div class="gift-area">
+    <div class="gift" id="gift" role="button" tabindex="0" aria-label="Відкрити подарунок">
+      <div class="box"></div><div class="lid"></div><div class="bow"></div>
+    </div>
+  </div>
+  <button class="primary" id="open">🎁 Відкрити мій подарунок</button>
+  <div class="controls">
+    <button class="secondary" id="music" type="button">♫ Увімкнути Him &amp; I</button>
+  </div>
+  <div id="musicPlayer" class="music-player" aria-live="polite">
+    <p>🎧 Твоя обрана мелодія</p>
+    <div class="video-frame">
+      <iframe id="youtube" title="G-Eazy, Halsey — Him &amp; I (Slowed + Reverb)" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <small>Якщо музика не почалася автоматично, натисни ▶ у відео.</small>
+  </div>
+  <section id="letter">
+    <h2>Маріє, з Новим роком! ❤️</h2>
+    <p>Хочу побажати тобі не просто щастя, а справжнього душевного тепла.</p>
+    <p>Нехай твої очі частіше світяться від радості, серце буде сповнене спокою, а кожен новий день приносить щось прекрасне.</p>
+    <p>Бажаю тобі щирих усмішок, приємних несподіванок і людей, поруч із якими можна бути собою. Нехай здійснюються твої мрії, а в житті буде якомога більше світлих моментів.</p>
+    <p>Дякую тобі за те, що ти є в моєму житті. Можливо, не всі слова можна сказати вголос, але деякі люди займають особливе місце в серці.</p>
+    <p>Нехай цей рік буде до тебе добрим, ніжним і щедрим на щасливі миті.</p>
+    <p style="text-align:center">З теплом і найкращими побажаннями…</p>
+    <button class="heart" id="heart" aria-label="Відкрити ще одне побажання">❤️</button>
+    <p id="secret">Нехай у новому році в тебе буде якомога більше приводів усміхатися. І нехай поруч завжди будуть люди, які цінують тебе. ✨</p>
+  </section>
+  <footer>Зроблено з теплом саме для тебе</footer>
+</main>
+<script>
+const symbols=["❄","❅","✧","·"];
+for(let i=0;i<34;i++){
+  const s=document.createElement("span");s.className="snow";s.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  s.style.left=Math.random()*100+"vw";s.style.fontSize=(9+Math.random()*16)+"px";
+  s.style.opacity=.35+Math.random()*.6;s.style.animationDuration=(8+Math.random()*13)+"s";
+  s.style.animationDelay=(-Math.random()*18)+"s";document.body.appendChild(s);
+}
+const canvas=document.getElementById("fireworks"),ctx=canvas.getContext("2d");
+let particles=[],animating=false;
+function resize(){const d=window.devicePixelRatio||1;canvas.width=innerWidth*d;canvas.height=innerHeight*d;ctx.setTransform(d,0,0,d,0,0)}
+resize();addEventListener("resize",resize);
+function burst(x,y){
+  const colors=["#ffe6a2","#ffb7ca","#fff","#a9d7ff"];
+  for(let i=0;i<48;i++){const a=Math.random()*Math.PI*2,s=1+Math.random()*3.5;
+    particles.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:48+Math.random()*28,color:colors[Math.floor(Math.random()*colors.length)]});}
+}
+function animate(){
+  ctx.clearRect(0,0,innerWidth,innerHeight);particles=particles.filter(p=>p.life>0);
+  for(const p of particles){p.x+=p.vx;p.y+=p.vy;p.vy+=.022;p.vx*=.99;p.life--;
+    ctx.globalAlpha=Math.max(0,p.life/76);ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(p.x,p.y,2,0,Math.PI*2);ctx.fill();}
+  ctx.globalAlpha=1;if(particles.length)requestAnimationFrame(animate);else animating=false;
+}
+function celebrate(){
+  for(let i=0;i<5;i++)setTimeout(()=>{burst(innerWidth*(.18+Math.random()*.64),innerHeight*(.14+Math.random()*.35));
+    if(!animating){animating=true;animate();}},i*330);
+}
+function openGift(){
+  document.getElementById("gift").classList.add("opened");
+  document.getElementById("letter").style.display="block";
+  document.getElementById("open").style.display="none";
+  celebrate();setTimeout(()=>document.getElementById("letter").scrollIntoView({behavior:"smooth",block:"nearest"}),250);
+}
+document.getElementById("open").addEventListener("click",openGift);
+const gift=document.getElementById("gift");
+gift.addEventListener("click",openGift);
+gift.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openGift();}});
+document.getElementById("heart").addEventListener("click",()=>{
+  document.getElementById("secret").style.display="block";celebrate();
+});
+/* Вбудований офіційний програвач YouTube: відтворення запускається дією відвідувача. */
+document.getElementById("music").addEventListener("click",()=>{
+  const panel=document.getElementById("musicPlayer");
+  const frame=document.getElementById("youtube");
+  if(panel.style.display!=="block"){
+    frame.src="https://www.youtube-nocookie.com/embed/6m8FF9iEjMI?rel=0&playsinline=1&autoplay=1";
+    panel.style.display="block";
+    document.getElementById("music").textContent="♫ Приховати програвач";
+  }else{
+    panel.style.display="none";
+    frame.src="";
+    document.getElementById("music").textContent="♫ Увімкнути Him & I";
+  }
+});
+
+</script>
+</body>
+</html>
